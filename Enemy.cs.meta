@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 561c5e3894ef6b04ca1c03b737d886c4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - tank: {fileID: 315432345523704195, guid: 1d6930b12b73a5542bea4f8842b701a9, type: 3}
+  - emoji: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
